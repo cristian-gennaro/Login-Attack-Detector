@@ -1,0 +1,9 @@
+Oct  7 14:01:01 server sshd[1201]: Failed password for root from 45.33.12.9 port 51122 ssh2
+Oct  7 14:01:03 server sshd[1202]: Failed password for root from 45.33.12.9 port 51123 ssh2
+Oct  7 14:01:05 server sshd[1203]: Failed password for invalid user admin from 45.33.12.9 port 51124 ssh2
+Oct  7 14:01:07 server sshd[1204]: Failed password for invalid user test from 45.33.12.9 port 51125 ssh2
+Oct  7 14:01:09 server sshd[1205]: Failed password for invalid user oracle from 45.33.12.9 port 51126 ssh2
+Oct  7 14:01:15 server sshd[1206]: Accepted password for root from 45.33.12.9 port 51127 ssh2
+Oct  7 14:05:10 server sshd[1210]: Accepted password for alice from 192.168.1.20 port 50000 ssh2
+Oct  7 14:20:44 server sshd[1215]: Failed password for bob from 192.168.1.35 port 50210 ssh2
+Oct  7 14:20:52 server sshd[1216]: Accepted password for bob from 192.168.1.35 port 50211 ssh2
